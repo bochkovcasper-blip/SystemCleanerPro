@@ -1,0 +1,5 @@
+{
+  "version": "2.8",
+  "url": "https://github.com",
+  "notes": "• Добавлена очистка кэша Telegram Desktop и Discord\n• Добавлена очистка кэша Steam, Epic Games и Battle.net\n• Добавлено глубокое сжатие системных компонентов Windows (DISM)"
+}
