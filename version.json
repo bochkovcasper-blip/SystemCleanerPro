@@ -1,5 +1,5 @@
 {
   "version": "2.8",
-  "url": "https://github.com",
+  "url": "https://github.com/bochkovcasper-blip/SystemCleanerPro/releases/download/v2.8/Setup_SystemCleanerPro_v2.8.exe",
   "notes": "• Добавлена очистка кэша Telegram Desktop и Discord\n• Добавлена очистка кэша Steam, Epic Games и Battle.net\n• Добавлено глубокое сжатие системных компонентов Windows (DISM)"
 }
